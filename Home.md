@@ -1,1 +1,1 @@
-Welcome to the shitty wiki!
+[[Status]]
